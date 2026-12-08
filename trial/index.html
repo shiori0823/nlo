@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>まず1か月、試してから決める。｜ノーリミッツ岡山 トライアルキャンペーン</title>
+<meta name="description" content="12月31日まで。入会金・事務手数料13,200円が0円。初回60分パーソナル無料、1か月8,800円（税込）で通い放題。12月中のお申し込みなら、通い始めは1月からでも大丈夫です。">
+<meta property="og:title" content="まず1か月、試してから決める。｜ノーリミッツ岡山">
+<meta property="og:description" content="入会金・事務手数料13,200円が0円。12月中のお申し込みなら、通い始めは1月からでもOK。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shiori0823.github.io/nlo/trial/">
+<meta property="og:site_name" content="ノーリミッツ岡山">
+<meta property="og:image" content="https://shiori0823.github.io/nlo/trial/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="トライアルキャンペーン 入会金13,200円が0円">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="ja_JP">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Oswald:wght@500;600;700&display=swap">
+<style>
+  /* ノーリミッツ岡山：白地・黒文字、差し色はブランドのオレンジのみ。 */
+  :root{
+    color-scheme: light;
+    --paper:#ffffff; --tint:#f7f4f0; --wash:#fdeee2;
+    --ink:#111418; --sub:#4a4f55; --faint:#6f757b; --rule:#ddd8d2;
+    --orange:#ea6a1e; --orange-ink:#c2510d;
+    --f-body:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",system-ui,sans-serif;
+    --f-num:"Oswald",Arial,sans-serif;
+    --col:44rem; --wide:60rem;
+  }
+  *,*::before,*::after{ box-sizing:border-box; }
+  html{ -webkit-text-size-adjust:100%; scroll-behavior:smooth; }
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:var(--f-body); font-size:1rem; font-weight:500;
+    line-height:1.95; letter-spacing:.01em; padding-bottom:5.5rem;
+  }
+  @media (min-width:800px){ body{ padding-bottom:0; } }
+  img{ max-width:100%; height:auto; display:block; }
+  a{ color:var(--orange-ink); }
+
+  .wrap{
+    width:100%; max-width:var(--col); margin-inline:auto;
+    padding-left:max(1.25rem, env(safe-area-inset-left, 0px));
+    padding-right:max(1.25rem, env(safe-area-inset-right, 0px));
+  }
+  .wrap.wide{ max-width:var(--wide); }
+  .sec{ padding-block:4rem; }
+  @media (min-width:800px){ .sec{ padding-block:5.5rem; } }
+  .tinted{ background:var(--tint); }
+
+  h1,h2,h3{ margin:0; font-weight:900; line-height:1.45; text-wrap:balance; }
+  h2{ font-size:1.5rem; margin-bottom:1.75rem; }
+  @media (min-width:800px){ h2{ font-size:1.875rem; } }
+  h3{ font-size:1.125rem; }
+  p{ margin:0 0 1.4rem; }
+  p:last-child{ margin-bottom:0; }
+  strong{ font-weight:900; }
+
+  .eyebrow{
+    display:flex; align-items:center; gap:.7rem;
+    font-size:.8125rem; font-weight:900; letter-spacing:.18em;
+    color:var(--orange-ink); line-height:1; margin:0 0 1rem;
+  }
+  .eyebrow::before{ content:""; width:1.75rem; height:3px; background:var(--orange); flex:none; }
+
+  /* ヒーロー */
+  .hero{ padding-block:2.5rem 3.5rem; }
+  .hero-grid{ display:grid; gap:2rem; }
+  @media (min-width:860px){ .hero-grid{ grid-template-columns:1fr 20rem; gap:3rem; align-items:center; } }
+  .badge{
+    display:inline-block; background:var(--orange); color:var(--ink);
+    font-size:.875rem; font-weight:900; letter-spacing:.08em;
+    padding:.4rem 1rem; border-radius:2px; margin-bottom:1.25rem;
+  }
+  .hero h1{ font-size:clamp(1.75rem,6.4vw,2.75rem); line-height:1.35; margin-bottom:1.25rem; }
+  .hero .desc{ font-size:1rem; color:var(--sub); margin-bottom:1.5rem; }
+
+  .headline{
+    border-top:3px solid var(--ink); border-bottom:1px solid var(--rule);
+    padding-block:1.25rem; margin-bottom:1.25rem;
+  }
+  .headline .what{ font-size:.9375rem; font-weight:900; margin:0 0 .35rem; }
+  .headline .nums{ display:flex; align-items:baseline; flex-wrap:wrap; gap:.6rem; margin:0; }
+  .headline .was{
+    font-family:var(--f-num); font-size:1.5rem; font-weight:700;
+    color:var(--faint); text-decoration:line-through;
+  }
+  .headline .arrow{ font-size:1.125rem; font-weight:900; color:var(--orange); }
+  .headline .now{
+    font-family:var(--f-num); font-size:clamp(2.75rem,10vw,3.75rem); font-weight:700;
+    line-height:1; color:var(--orange-ink);
+  }
+  .headline .now span{ font-family:var(--f-body); font-size:.4em; font-weight:900; margin-left:.15em; }
+
+  .jan{
+    background:var(--wash); border-radius:3px; padding:1rem 1.15rem;
+    font-size:.9375rem; font-weight:900; line-height:1.75; margin-bottom:1.75rem;
+  }
+  .jan em{ font-style:normal; color:var(--orange-ink); }
+
+  .cta{
+    display:inline-flex; align-items:center; justify-content:center; width:100%; gap:.5rem;
+    background:var(--orange); color:var(--ink);
+    font-size:1.0625rem; font-weight:900; letter-spacing:.04em; line-height:1.4;
+    padding:1.05rem 1.5rem; border-radius:3px; text-decoration:none;
+    box-shadow:0 2px 0 rgba(17,20,24,.18);
+    transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .cta:hover{ transform:translateY(-1px); box-shadow:0 4px 0 rgba(17,20,24,.18); }
+  .cta:focus-visible{ outline:3px solid var(--ink); outline-offset:3px; }
+  @media (min-width:560px){ .cta{ width:auto; min-width:20rem; } }
+  .cta-note{ margin:.75rem 0 0; font-size:.8125rem; color:var(--faint); line-height:1.75; }
+  .hero img{ border-radius:3px; width:100%; }
+  .credit{ font-size:.75rem; color:var(--faint); line-height:1.6; margin-top:.5rem; }
+
+  /* 特典 */
+  .perks{ display:flex; flex-direction:column; gap:1rem; }
+  @media (min-width:760px){ .perks{ flex-direction:row; } }
+  .perk{
+    flex:1; background:var(--paper); border:2px solid var(--rule); border-radius:3px;
+    padding:1.5rem 1.25rem; display:flex; flex-direction:column; gap:.5rem;
+  }
+  .perk.lead{ border:3px solid var(--orange); }
+  .perk .n{
+    font-family:var(--f-num); font-size:1.125rem; font-weight:700;
+    color:var(--orange-ink); line-height:1;
+  }
+  .perk h3{ font-size:1rem; }
+  .perk .v{
+    font-family:var(--f-num); font-size:2.125rem; font-weight:700; line-height:1.1;
+  }
+  .perk .v small{ font-family:var(--f-body); font-size:.4em; font-weight:900; margin-left:.2em; }
+  .perk .v .strike{ font-size:.5em; color:var(--faint); text-decoration:line-through; margin-right:.3em; }
+  .perk p{ font-size:.875rem; color:var(--sub); line-height:1.8; margin:0; }
+
+  /* 悩み */
+  .checks{ list-style:none; margin:0 0 2rem; padding:0; }
+  .checks li{
+    display:grid; grid-template-columns:1.4rem 1fr; gap:.25rem;
+    align-items:start; padding:.85rem 0;
+    border-bottom:1px solid var(--rule); font-size:.9375rem; line-height:1.85;
+  }
+  .checks li:first-child{ border-top:1px solid var(--rule); }
+  .checks li::before{
+    content:""; width:.55rem; height:.55rem; margin-top:.75rem;
+    background:var(--orange); border-radius:1px;
+  }
+  .lead-line{
+    font-size:1.0625rem; font-weight:900; line-height:1.8;
+    border-left:5px solid var(--orange); padding:.1rem 0 .1rem 1rem; margin:0 0 1.5rem;
+  }
+
+  /* 流れ */
+  .steps{ display:flex; flex-direction:column; gap:1rem; }
+  .step{ background:var(--paper); border:2px solid var(--ink); border-radius:3px; padding:1.25rem; }
+  .step .label{
+    display:inline-block; background:var(--ink); color:var(--paper);
+    font-family:var(--f-num); font-size:.8125rem; font-weight:700; letter-spacing:.12em;
+    padding:.15rem .6rem; border-radius:2px; margin-bottom:.6rem;
+  }
+  .step h3{ margin-bottom:.45rem; }
+  .step p{ font-size:.9375rem; color:var(--sub); margin:0; }
+
+  /* 声 */
+  .voice{ background:var(--wash); border-radius:3px; padding:1.75rem 1.25rem; }
+  @media (min-width:700px){ .voice{ padding:2.25rem 2rem; } }
+  .voice .q{ font-size:1.0625rem; font-weight:900; line-height:1.85; margin-bottom:1rem; }
+  .voice .who{ font-size:.875rem; font-weight:700; color:var(--orange-ink); margin:0 0 .4rem; }
+  .voice .disc{ font-size:.75rem; color:var(--faint); line-height:1.7; margin:0; }
+
+  /* 詳細 */
+  .facts{ margin:0 0 2rem; border-top:3px solid var(--ink); }
+  .facts > div{ display:grid; grid-template-columns:1fr; padding:.9rem 0; border-bottom:1px solid var(--rule); }
+  @media (min-width:560px){ .facts > div{ grid-template-columns:8rem 1fr; gap:1rem; align-items:baseline; } }
+  .facts dt{ font-size:.8125rem; font-weight:900; letter-spacing:.06em; color:var(--faint); line-height:1.9; }
+  .facts dd{ margin:0; font-size:.9375rem; line-height:1.9; }
+  .facts dd small{ display:block; font-size:.8125rem; color:var(--faint); line-height:1.75; }
+
+  /* FAQ */
+  .faq{ border-top:1px solid var(--rule); }
+  .faq details{ border-bottom:1px solid var(--rule); }
+  .faq summary{
+    display:grid; grid-template-columns:1.4rem 1fr 1.25rem; gap:.5rem;
+    align-items:start; padding:1.1rem 0; cursor:pointer; list-style:none;
+    font-size:1rem; font-weight:900; line-height:1.75;
+  }
+  .faq summary::-webkit-details-marker{ display:none; }
+  .faq summary::before{ content:"Q"; font-family:var(--f-num); font-weight:700; color:var(--orange-ink); line-height:1.75; }
+  .faq summary::after{
+    content:""; width:.6rem; height:.6rem; margin-top:.55rem; justify-self:end;
+    border-right:2px solid var(--faint); border-bottom:2px solid var(--faint);
+    transform:rotate(45deg); transition:transform .2s ease;
+  }
+  .faq details[open] summary::after{ transform:rotate(-135deg); }
+  .faq summary:focus-visible{ outline:3px solid var(--orange); outline-offset:2px; }
+  .faq .a{ padding:0 1rem 1.4rem 1.9rem; font-size:.9375rem; color:var(--sub); line-height:1.9; }
+
+  /* クロージング */
+  .closing{ background:var(--orange); color:var(--ink); }
+  .closing h2{ font-size:clamp(1.375rem,5vw,2rem); }
+  .closing .eyebrow{ color:var(--ink); }
+  .closing .eyebrow::before{ background:var(--ink); }
+  .closing .cta{ background:var(--ink); color:var(--paper); box-shadow:0 2px 0 rgba(17,20,24,.25); }
+  .closing .cta-note{ color:var(--ink); opacity:.78; }
+
+  .site-footer{
+    padding-block:2.5rem; border-top:1px solid var(--rule);
+    font-size:.8125rem; color:var(--faint); line-height:1.9;
+  }
+  .site-footer a{ font-weight:700; }
+
+  .sticky{
+    position:fixed; left:0; right:0; bottom:0; z-index:20;
+    background:var(--paper); border-top:1px solid var(--rule);
+    padding:.7rem max(1.25rem, env(safe-area-inset-left, 0px));
+    padding-bottom:calc(.7rem + env(safe-area-inset-bottom, 0px));
+    box-shadow:0 -6px 20px -14px rgba(0,0,0,.45);
+  }
+  @media (min-width:800px){ .sticky{ display:none; } }
+
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    *{ transition:none !important; animation:none !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ヒーロー -->
+<header class="hero">
+  <div class="wrap wide">
+    <div class="hero-grid">
+      <div>
+        <p class="badge">トライアルキャンペーン　12月31日まで</p>
+        <h1>まず1か月、<br>試してから決める。</h1>
+        <p class="desc">1か月分の料金でお試しいただき、来月も続けるかどうかは月末に決められます。</p>
+        <div class="headline">
+          <p class="what">入会金・事務手数料が</p>
+          <p class="nums">
+            <span class="was">13,200円</span>
+            <span class="arrow">▶</span>
+            <span class="now">0<span>円</span></span>
+          </p>
+        </div>
+        <p class="jan">12月中のお申し込みで適用されます。<br><em>通い始めは1月からでも大丈夫です。</em></p>
+        <a class="cta" href="https://book.squareup.com/appointments/wt2javqwtod98y/location/3D1YXSYDHHNYE/services" target="_blank" rel="noopener">▶ まずは見学を予約する</a>
+        <p class="cta-note">見学は無料・15分ほどです。そのままお帰りいただいて構いません。24時間受け付けています。</p>
+      </div>
+      <figure style="margin:0">
+        <img src="assets/gym/members-group.jpg" alt="ノーリミッツ岡山のメンバーのみなさん" width="1350" height="1800">
+        <p class="credit">年齢も目的もさまざまな方が通っています。</p>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<!-- 特典 -->
+<section class="sec tinted">
+  <div class="wrap wide">
+    <p class="eyebrow">Campaign</p>
+    <h2>キャンペーンの内容</h2>
+    <div class="perks">
+      <div class="perk lead">
+        <p class="n" style="margin:0">01</p>
+        <h3>入会金・事務手数料</h3>
+        <p class="v" style="margin:0"><span class="strike">13,200円</span>0<small>円</small></p>
+        <p>はじめにかかる費用が、まるごと不要になります。</p>
+      </div>
+      <div class="perk">
+        <p class="n" style="margin:0">02</p>
+        <h3>初回限定パーソナル 60分</h3>
+        <p class="v" style="margin:0">無料</p>
+        <p>マシンの使い方も、トレーニングの組み立ても、最初にお教えします。</p>
+      </div>
+      <div class="perk">
+        <p class="n" style="margin:0">03</p>
+        <h3>通い放題プラン 1か月</h3>
+        <p class="v" style="margin:0">8,800<small>円</small></p>
+        <p>税込。1か月分の料金でお試しいただけます。</p>
+      </div>
+    </div>
+    <p class="lead-line" style="margin-top:2rem">続けるかどうかは、1か月通ってから決めてください。</p>
+  </div>
+</section>
+
+<!-- 1月スタート -->
+<section class="sec">
+  <div class="wrap">
+    <p class="eyebrow">Start</p>
+    <h2>「年明けから」の方も、<br>今月中にお申し込みください。</h2>
+    <p>12月は、忘年会も大掃除もあります。「どうせ続かないから、1月から始めよう」——そう思われる方は少なくありません。</p>
+    <p class="lead-line">12月中にお申し込みいただければ、通い始めは1月からでも、キャンペーンは適用されます。</p>
+    <p>お申し込みだけ年内に済ませておいて、実際に通うのは年明けから。その形で問題ありません。</p>
+    <p>キャンペーンは12月31日で終了します。1月に入ってからのお申し込みには、入会金・事務手数料13,200円がかかります。</p>
+  </div>
+</section>
+
+<!-- こんな方へ -->
+<section class="sec tinted">
+  <div class="wrap">
+    <p class="eyebrow">For</p>
+    <h2>こんな方に</h2>
+    <ul class="checks">
+      <li><span>運動を始めたいけれど、続くかどうか自信がない</span></li>
+      <li><span>ジムに入会したものの、通わなくなった経験がある</span></li>
+      <li><span>マシンの使い方がわからず、何をすればいいかわからない</span></li>
+      <li><span>自己流のトレーニングでいいのか、不安がある</span></li>
+      <li><span>来年こそ、体を変えたいと思っている</span></li>
+    </ul>
+    <p>1か月試してから決められるので、「合わなかったらどうしよう」を抱えたまま入会する必要がありません。</p>
+  </div>
+</section>
+
+<!-- 流れ -->
+<section class="sec">
+  <div class="wrap">
+    <p class="eyebrow">Flow</p>
+    <h2>お申し込みから、1か月後まで</h2>
+    <div class="steps">
+      <div class="step">
+        <p class="label" style="margin-top:0">STEP 1</p>
+        <h3>見学する（無料・15分ほど）</h3>
+        <p>ジムの中を見て、雰囲気を確かめてください。そのままお帰りいただいても構いません。</p>
+      </div>
+      <div class="step">
+        <p class="label" style="margin-top:0">STEP 2</p>
+        <h3>初回パーソナル 60分（無料）</h3>
+        <p>マシンの使い方と、あなたに合ったトレーニングの進め方をお伝えします。</p>
+      </div>
+      <div class="step">
+        <p class="label" style="margin-top:0">STEP 3</p>
+        <h3>1か月、通い放題で試す（8,800円・税込）</h3>
+        <p>ご自分のペースで通ってください。わからないことは、いつでもスタッフにお聞きください。</p>
+      </div>
+      <div class="step">
+        <p class="label" style="margin-top:0">STEP 4</p>
+        <h3>月末に、続けるかどうかを決める</h3>
+        <p>1か月通ってみて、ご自分で判断してください。無理におすすめすることはありません。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 声 -->
+<section class="sec tinted">
+  <div class="wrap">
+    <p class="eyebrow">Voice</p>
+    <h2>通っている方の声</h2>
+    <div class="voice">
+      <p class="q">「自分では絶対に気づかないことに気づけて、できるようになりました。」</p>
+      <p class="q" style="margin-bottom:1.25rem">「何歳になっても関係ない。できることは、まだたくさんあります。」</p>
+      <p class="who">40代女性・会員歴1年</p>
+      <p class="disc">※個人の感想です。効果には個人差があります。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 詳細 -->
+<section class="sec" id="apply">
+  <div class="wrap">
+    <p class="eyebrow">Details</p>
+    <h2>キャンペーン概要</h2>
+    <dl class="facts">
+      <div><dt>期間</dt><dd>2026年12月31日（木）まで<small>お申し込みの受付が12月中であれば適用されます。</small></dd></div>
+      <div><dt>特典</dt><dd>入会金・事務手数料 13,200円 → 0円／初回限定60分パーソナル 無料</dd></div>
+      <div><dt>お試し料金</dt><dd>通い放題プラン 1か月 8,800円<small>すべて税込</small></dd></div>
+      <div><dt>通い始め</dt><dd>12月からでも、1月からでも結構です</dd></div>
+      <div><dt>継続の判断</dt><dd>1か月通ったあと、月末にお決めいただけます</dd></div>
+      <div><dt>会場</dt><dd>ノーリミッツ岡山</dd></div>
+    </dl>
+    <a class="cta" href="https://book.squareup.com/appointments/wt2javqwtod98y/location/3D1YXSYDHHNYE/services" target="_blank" rel="noopener">▶ まずは見学を予約する</a>
+    <p class="cta-note">予約ページが開きます。ご希望の日時を選ぶだけです。ご来店・お電話でのお問い合わせも歓迎しています。</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec tinted">
+  <div class="wrap">
+    <p class="eyebrow">FAQ</p>
+    <h2>よくある質問</h2>
+    <div class="faq">
+      <details open>
+        <summary>1月から通いたいのですが、申し込みは今でもいいですか？</summary>
+        <div class="a">はい。12月中にお申し込みいただければ、通い始めが1月からでもキャンペーンは適用されます。お申し込みだけ年内に済ませておいてください。</div>
+      </details>
+      <details>
+        <summary>1か月試して、続けないこともできますか？</summary>
+        <div class="a">できます。月末にご自分で判断していただく仕組みです。こちらから無理におすすめすることはありません。</div>
+      </details>
+      <details>
+        <summary>運動がまったくの初心者でも大丈夫ですか？</summary>
+        <div class="a">大丈夫です。初回の60分パーソナルで、マシンの使い方からお教えします。年齢も目的もさまざまな方が通っています。</div>
+      </details>
+      <details>
+        <summary>見学だけでもいいですか？</summary>
+        <div class="a">もちろんです。15分ほどで中をご覧いただけます。その場でお申し込みいただく必要はありません。</div>
+      </details>
+      <details>
+        <summary>パワーリフティングをやらないと通えませんか？</summary>
+        <div class="a">そんなことはありません。体力づくり、健康維持、ダイエットなど、目的は人それぞれです。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- クロージング -->
+<section class="sec closing">
+  <div class="wrap">
+    <p class="eyebrow">Message</p>
+    <h2>来年こそ、と思っているなら。<br>申し込みだけ、年内に。</h2>
+    <p>通い始めるのは1月からで構いません。</p>
+    <p>ただ、入会金・事務手数料13,200円が0円になるのは、<strong>12月31日まで</strong>です。</p>
+    <a class="cta" href="https://book.squareup.com/appointments/wt2javqwtod98y/location/3D1YXSYDHHNYE/services" target="_blank" rel="noopener">▶ まずは見学を予約する</a>
+    <p class="cta-note">見学は無料・15分ほど。24時間受け付けています。</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>ノーリミッツ岡山　NO LIMITS OKAYAMA<br><a href="https://nolimits-gym-okayama.com/" target="_blank" rel="noopener">ホームページ</a>　／　<a href="../">お知らせ一覧</a></p>
+  </div>
+</footer>
+
+<div class="sticky">
+  <a class="cta" href="https://book.squareup.com/appointments/wt2javqwtod98y/location/3D1YXSYDHHNYE/services" target="_blank" rel="noopener">▶ まずは見学を予約する</a>
+</div>
+
+</body>
+</html>
